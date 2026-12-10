@@ -1,6 +1,5 @@
 
 
-
 class test extends uvm_test;
   env env_o;
   sequence1 bseq;
