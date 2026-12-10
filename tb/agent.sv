@@ -1,6 +1,5 @@
 
 
-
 class agent extends uvm_agent;
 
 bit is_active=1;
