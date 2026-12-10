@@ -1,22 +1,14 @@
 
-class sequence1 extends uvm_sequence#(transaction);
+class sequencer extends uvm_sequencer#(transaction);
 
-transaction pkt;
+ `uvm_component_utils(sequencer)
 
-`uvm_object_utils(sequence1)
-
-function new(string name="sequence1");
-super.new(name);
+function new(string name ="sequencer",uvm_component parent=null);
+ super.new(name,parent);
 endfunction
 
-task body();
-repeat(1000)begin
-pkt= transaction::type_id::create("pkt");
-start_item(pkt);
-assert(pkt.randomize());
-finish_item(pkt);
-end
-
-endtask
+function void build_phase(uvm_phase phase);
+super.build_phase(phase);
+endfunction
 
 endclass
