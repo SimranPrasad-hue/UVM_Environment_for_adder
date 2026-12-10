@@ -1,6 +1,5 @@
 
 
-
 class transaction extends uvm_sequence_item;
 rand bit [3:0]a;
 rand bit [3:0]b;
