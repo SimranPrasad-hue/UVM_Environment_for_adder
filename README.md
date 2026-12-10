@@ -8,7 +8,7 @@ This project implements a UVM-based verification environment for a synchronous 4
 
 - Transaction
 - Sequence
-- Sequencer
+- Sequencer 
 - Driver
 - Monitor
 - Scoreboard
