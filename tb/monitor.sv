@@ -1,5 +1,4 @@
 
-
 class monitor extends uvm_monitor;
 
 virtual adder_inf vif;
